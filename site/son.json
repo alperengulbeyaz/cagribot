@@ -26,6 +26,12 @@
   "kategori": "Adana Teknokent",
   "items": [
    {
+    "baslik": "TechGreen DemoDay’de Üçüncülük Başarısı",
+    "link": "https://cukurovateknokent.com/techgreen-demodayde-ucunculuk-basarisi/",
+    "tarih": "26.11.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "GDG Adana Toplantısı 3",
     "link": "https://cukurovateknokent.com/gdg-adana-toplantisi-3/",
     "tarih": "09.11.2026",
@@ -35,12 +41,6 @@
     "baslik": "GDG Adana Toplantısı 2",
     "link": "https://cukurovateknokent.com/gdg-adana-toplantisi-2/",
     "tarih": "30.10.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "PROJE GELİŞTİRME ATÖLYESİ",
-    "link": "https://cukurovateknokent.com/proje-gelistirme-atolyesi/",
-    "tarih": "28.10.2026",
     "tur": "Haber"
    }
   ]
@@ -118,20 +118,20 @@
   "kategori": "Gaziantep OSB Teknokent",
   "items": [
    {
-    "baslik": "Genel Müdürümüz Sayın İpek Yardım, medikal cihaz ve hastane ekipmanları üretimi alanında faaliyet gösteren Schröder Medikal Ticaret A.Ş.…",
-    "link": "https://www.instagram.com/p/Df7c-seDh0y/",
+    "baslik": "25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü kapsamında TMMOB İnşaat Mühendisleri Odası Gaziantep Şubesi tarafından…",
+    "link": "https://www.instagram.com/p/DgM-4pYjsgq/",
+    "tarih": "25.11.2026",
+    "tur": "Etkinlik"
+   },
+   {
+    "baslik": "Genel Müdürümüz İpek Yardım, KOSGEB Girişimci Destek Programı kapsamında KOSGEB Gaziantep İl Müdürlüğünde düzenlenen Jüri Toplantısı’na…",
+    "link": "https://www.instagram.com/p/DgNThDJjhbP/",
     "tarih": "",
     "tur": "Etkinlik"
    },
    {
-    "baslik": "🌸 19 Kasım Dünya Kadın Girişimciler Günü Kutlu Olsun! 💡 Fikirleriyle yeniliğe öncülük eden, üreten ve geleceğe ilham veren tüm kadın…",
-    "link": "https://www.instagram.com/p/Df7Msd7OeXj/",
-    "tarih": "",
-    "tur": "Etkinlik"
-   },
-   {
-    "baslik": "Avrupa Birliği ve T.C. Sanayi ve Teknoloji Bakanlığı Kalkınma Ajansları Genel Müdürlüğü tarafından finanse edilen, Uluslararası Göç…",
-    "link": "https://www.instagram.com/p/Df2PO75jimX/",
+    "baslik": "Hasan Kalyoncu Üniversitesi (HKÜ) tarafından TÜBİTAK, Gaziantep Ticaret Odası (GTO) ve HKÜ OSB Teknokent iş birliğiyle bu yıl 13’üncüsü…",
+    "link": "https://www.instagram.com/p/DgNRjjuDidD/",
     "tarih": "",
     "tur": "Etkinlik"
    }
@@ -164,6 +164,12 @@
   "kategori": "TÜBİTAK",
   "items": [
    {
+    "baslik": "FutureFoodS 2026 Uluslararası Ortak Çağrısı Açıldı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/futurefoods-2026-uluslararasi-ortak-cagrisi-acildi",
+    "tarih": "27.11.2026",
+    "tur": "Duyuru"
+   },
+   {
     "baslik": "EUP OHAMR 2027 Yılı Ortak Uluslararası Çağrısı Açıldı",
     "link": "https://tubitak.gov.tr/tr/duyuru/eup-ohamr-2027-yili-ortak-uluslararasi-cagrisi-acildi",
     "tarih": "23.11.2026",
@@ -186,18 +192,24 @@
     "link": "https://tubitak.gov.tr/tr/duyuru/4005-yenilikci-egitim-uygulamalari-destekleme-programinin-14-cagrisi-yayinlandi",
     "tarih": "13.11.2026",
     "tur": "Duyuru"
-   },
-   {
-    "baslik": "Kişiselleştirilmiş Tıp Avrupa Ortaklığı 2027 Yılı Çağrısı Açıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/kisisellestirilmis-tip-avrupa-ortakligi-2027-yili-cagrisi-acildi",
-    "tarih": "10.11.2026",
-    "tur": "Duyuru"
    }
   ]
  },
  "TÜBİTAK|https://tubitak.gov.tr/tr/haberler": {
   "kategori": "TÜBİTAK",
   "items": [
+   {
+    "baslik": "Gebze Teknik Üniversitesi Millî Teknoloji Atölyesi Düzenlenen Törenle Faaliyete Girdi",
+    "link": "https://tubitak.gov.tr/tr/haber/gebze-teknik-universitesi-milli-teknoloji-atolyesi-duzenlenen-torenle-faaliyete-girdi",
+    "tarih": "26.11.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "TÜBİTAK ile Suudi Arabistan Savunma Geliştirme Genel Kurumu Arasında Ar-Ge İş Birliği",
+    "link": "https://tubitak.gov.tr/tr/haber/tubitak-ile-suudi-arabistan-savunma-gelistirme-genel-kurumu-arasinda-ar-ge-birligi",
+    "tarih": "26.11.2026",
+    "tur": "Haber"
+   },
    {
     "baslik": "2026 Yılı “Üniversitelerin Alan Bazında Yetkinlik Analizi” Açıklandı",
     "link": "https://tubitak.gov.tr/tr/haber/2026-yili-universitelerin-alan-bazinda-yetkinlik-analizi-aciklandi",
@@ -214,18 +226,6 @@
     "baslik": "TÜBİTAK, Ateş Serbest-2026’da En Yeni Teknolojilerini Sergiledi",
     "link": "https://tubitak.gov.tr/tr/haber/tubitak-ates-serbest-2026da-en-yeni-teknolojilerini-sergiledi",
     "tarih": "14.10.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "TÜBİTAK’IN Enstitü Ve Ar-Ge Merkezleriyle Katıldığı Dünyanın En Prestijli Uzay Kongresi IAC 2026 Sona Erdi",
-    "link": "https://tubitak.gov.tr/tr/haber/tubitakin-enstitu-ve-ar-ge-merkezleriyle-katildigi-dunyanin-en-prestijli-uzay-kongresi-iac-2026-sona-erdi",
-    "tarih": "12.10.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Öğrencilerimiz 33. Balkan Bilgisayar Olimpiyatı’ndan Madalyalarla Döndü",
-    "link": "https://tubitak.gov.tr/tr/haber/ogrencilerimiz-33-balkan-bilgisayar-olimpiyatindan-madalyalarla-dondu",
-    "tarih": "11.10.2026",
     "tur": "Haber"
    }
   ]
@@ -444,6 +444,18 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ MİLLÎ TEKNOLOJİ ATÖLYESİ AÇILDI",
+    "link": "https://www.sanayi.gov.tr/medya/haber/gebze-teknik-universitesi-mill%C3%AE-teknoloji-atolyesi-acildi",
+    "tarih": "26.11.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "PETROKİMYA ALANINDA DEV YATIRIM",
+    "link": "https://www.sanayi.gov.tr/medya/haber/petrokimya-alaninda-dev-yatirim",
+    "tarih": "26.11.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "BAKAN KACIR, ÖZBEKİSTAN TEMASLARINI DEĞERLENDİRDİ",
     "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-ozbekistan-temaslarini-degerlendirdi",
     "tarih": "19.11.2026",
@@ -460,24 +472,24 @@
     "link": "https://www.sanayi.gov.tr/medya/haber/cop31-bilim-sanayi-ve-teknoloji-gunu",
     "tarih": "17.11.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "YEŞİL SANAYİYE ÇİFTE MÜJDE",
-    "link": "https://www.sanayi.gov.tr/medya/haber/yesil-sanayiye-cifte-mujde",
-    "tarih": "16.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "TÜRKİYE SANAYİ KARBONSUZLAŞMA YATIRIM PLATFORMU COP31’DE TANITILDI",
-    "link": "https://www.sanayi.gov.tr/medya/haber/turkiye-sanayi-karbonsuzlasma-yatirim-platformu-cop31de-tanitildi-2",
-    "tarih": "12.11.2026",
-    "tur": "Haber"
    }
   ]
  },
  "Sanayi ve Teknoloji Bakanlığı|https://www.sanayi.gov.tr/medya/duyurular/liste": {
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
+   {
+    "baslik": "Kahramanmaraş İdari Para Cezası Tebliğ Edilemeyen Firma Bilgileri",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kahramanmaraş-idari-para-cezası-tebliğ-edilemeyen-firma-bilg",
+    "tarih": "27.11.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Fatsa OSB İmar Planı Değişikliği",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#fatsa-osb-imar-planı-değişikliği",
+    "tarih": "26.11.2026",
+    "tur": "Duyuru"
+   },
    {
     "baslik": "Kayseri İncesu Organize Sanayi Bölgesi İmar Planı Değişikliği",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kayseri-incesu-organize-sanayi-bölgesi-imar-planı-değişikliğ",
@@ -494,18 +506,6 @@
     "baslik": "Sanayi ve Teknoloji Uzman Yardımcısı Alım Sonuçları",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#sanayi-ve-teknoloji-uzman-yardımcısı-alım-sonuçları",
     "tarih": "23.11.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "T.C. Dicle Kalkınma Ajansı Personel Alım İlanı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#t-c-dicle-kalkınma-ajansı-personel-alım-ilanı",
-    "tarih": "19.11.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Yalova Kompozit ve Kimya İhtisas Organize Sanayi Bölgesi Parselasyon Planı Onayı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#yalova-kompozit-ve-kimya-ihtisas-organize-sanayi-bölgesi-par",
-    "tarih": "19.11.2026",
     "tur": "Duyuru"
    }
   ]
