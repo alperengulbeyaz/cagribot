@@ -95,21 +95,21 @@
   "kategori": "Kahramanmaraş Teknokent",
   "items": [
    {
+    "baslik": "Kahramanmaraş Teknokent, 1,6 Milyar TL’lik Ar-Ge Satış Hacmine Ulaştı",
+    "link": "https://teknokentmaras.com/tr/haberler/kahramanmaras-teknokent-16-milyar-tllik-ar-ge-satis-hacmine-ulasti",
+    "tarih": "01.12.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "Sosyal Etki Maratonu’27 İçin Hazırlıklar Başladı",
+    "link": "https://teknokentmaras.com/tr/haberler/sosyal-etki-maratonu27-icin-hazirliklar-basladi",
+    "tarih": "01.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Bilgisayar ve Elektronik Sektöründen İstişare Buluşması",
     "link": "https://teknokentmaras.com/tr/haberler/bilgisayar-ve-elektronik-sektorunden-istisare-bulusmasi",
     "tarih": "30.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Kahramanmaraş Teknokent, DABKAF’26’nın Altın Sponsoru Oldu",
-    "link": "https://teknokentmaras.com/tr/haberler/kahramanmaras-teknokent-dabkaf26nin-altin-sponsoru-oldu",
-    "tarih": "13.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Doğu Akdeniz Bölgesel Kariyer Fuarı Başlıyor",
-    "link": "https://teknokentmaras.com/tr/haberler/dogu-akdeniz-bolgesel-kariyer-fuari-basliyor",
-    "tarih": "09.11.2026",
     "tur": "Haber"
    }
   ]
@@ -444,6 +444,12 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "YAPAY ZEKÂ VE İLETİŞİM FORUMU",
+    "link": "https://www.sanayi.gov.tr/medya/haber/yapay-zek%C3%A2-ve-iletisim-forumu",
+    "tarih": "01.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "12. ULUSLARARASI ÖĞRENCİ SEMPOZYUMU",
     "link": "https://www.sanayi.gov.tr/medya/haber/sdfsfsfsfs",
     "tarih": "28.11.2026",
@@ -466,18 +472,18 @@
     "link": "https://www.sanayi.gov.tr/medya/haber/petrokimya-alaninda-dev-yatirim",
     "tarih": "26.11.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "BAKAN KACIR, ÖZBEKİSTAN TEMASLARINI DEĞERLENDİRDİ",
-    "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-ozbekistan-temaslarini-degerlendirdi",
-    "tarih": "19.11.2026",
-    "tur": "Haber"
    }
   ]
  },
  "Sanayi ve Teknoloji Bakanlığı|https://www.sanayi.gov.tr/medya/duyurular/liste": {
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
+   {
+    "baslik": "Bireysel Danışmanlık Hizmeti Alımı",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#bireysel-danışmanlık-hizmeti-alımı",
+    "tarih": "01.12.2026",
+    "tur": "Duyuru"
+   },
    {
     "baslik": "Marmara Yüksek Teknoloji ve Makine İhtisas Organize Sanayi Bölgesi Ait İmar Planı Değişikliği Onayı",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#marmara-yüksek-teknoloji-ve-makine-ihtisas-organize-sanayi-b",
@@ -500,12 +506,6 @@
     "baslik": "Kahramanmaraş İdari Para Cezası Tebliğ Edilemeyen Firma Bilgileri",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kahramanmaraş-idari-para-cezası-tebliğ-edilemeyen-firma-bilg",
     "tarih": "27.11.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Fatsa OSB İmar Planı Değişikliği",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#fatsa-osb-imar-planı-değişikliği",
-    "tarih": "26.11.2026",
     "tur": "Duyuru"
    }
   ]
