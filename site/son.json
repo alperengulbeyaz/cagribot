@@ -141,6 +141,12 @@
   "kategori": "Niğde Teknokent",
   "items": [
    {
+    "baslik": "Niğde İl Milli Eğitim Müdürlüğü (KARGEM) ve Ortaöğretim Kurumlarımızı Teknoparkımızda Ağırladık",
+    "link": "https://www.nigdeteknopark.com/2026/12/02/nigde-il-milli-egitim-mudurlugu-kargem-ve-ortaogretim-kurumlarimizi-teknoparkimizda-agirladik/",
+    "tarih": "02.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Türk Silahlı Kuvvetlerini Güçlendirme Vakfı (TSKGV) Mersin Bölge Temsilciliğinden Teknoparkımıza Ziyaret",
     "link": "https://www.nigdeteknopark.com/2026/11/25/turk-silahli-kuvvetlerini-guclendirme-vakfi-tskgv-mersin-bolge-temsilciliginden-teknoparkimiza-ziyaret/",
     "tarih": "25.11.2026",
@@ -150,12 +156,6 @@
     "baslik": "Niğde’de Savunma Sanayi Yatırım ve Girişimcilik Buluşması Düzenlenecek",
     "link": "https://www.nigdeteknopark.com/2026/11/19/nigdede-savunma-sanayi-yatirim-ve-girisimcilik-bulusmasi-duzenlenecek/",
     "tarih": "19.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Uluslararası “Tech QyzPU – Niğde Hack” Hackathonu İçin Geri Sayım Başladı! 🚀🌍",
-    "link": "https://www.nigdeteknopark.com/2026/11/18/uluslararasi-tech-qyzpu-nigde-hack-hackathonu-icin-geri-sayim-basladi-%f0%9f%9a%80%f0%9f%8c%8d/",
-    "tarih": "18.11.2026",
     "tur": "Haber"
    }
   ]
@@ -339,6 +339,12 @@
   "kategori": "Kalkınma Ajansları",
   "items": [
    {
+    "baslik": "Osmaniye’de Yer Fıstığı Paneli Düzenlendi | ...",
+    "link": "https://www.dogaka.gov.tr/haber/osmaniye-de-yer-fistigi-paneli-duzenlendi/2400",
+    "tarih": "02.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Geleceği şekillendiren, her nesle umut ve bilgiyle ışık tutan tüm öğretmenlerimizin Öğretmenler Günü kutlu olsun! | ...",
     "link": "https://www.dogaka.gov.tr/haber/gelecegi-sekillendiren-her-nesle-umut-ve-bilgiyle-isik-tutan-tum-ogretmenlerimizin-ogretmenler-gunu-kutlu-olsun/2399",
     "tarih": "24.11.2026",
@@ -359,12 +365,6 @@
    {
     "baslik": "DOĞAKA, COP31 Kapsamında Düzenlenen “Afet Sonrası Yapıların Kaldırılması ve Atık Yönetimi Stratejileri” Panelinde Yer Aldı |…",
     "link": "https://www.dogaka.gov.tr/haber/dogaka-cop31-kapsaminda-duzenlenen-afet-sonrasi-yapilarin-kaldirilmasi-ve-atik-yonetimi-stratejileri-panelinde-yer-aldi/2396",
-    "tarih": "19.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "COP31 Türkiye Antalya etkinlikleri kapsamında, Doğu Akdeniz Kalkınma Ajansı (DOĞAKA) ev sahipliğinde inşaat ve yıkıntı atıklarının geri…",
-    "link": "https://www.dogaka.gov.tr/haber/cop31-turkiye-antalya-etkinlikleri-kapsaminda-dogu-akdeniz-kalkinma-ajansi-dogaka-ev-sahipliginde-insaat-ve-yikinti-atiklarinin-geri-kazanimi-ile-afet-sonrasi-yeniden-yapilanmada-surdurulebilir-yaklasimlarin-ele-alindigi-bir-etkinlik-gerceklestirildi/2395",
     "tarih": "19.11.2026",
     "tur": "Haber"
    }
@@ -444,6 +444,12 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "ASO 63. KURULUŞ YILI ÖDÜL TÖRENİ",
+    "link": "https://www.sanayi.gov.tr/medya/haber/aso-63-kurulus-yili-odul-toreni",
+    "tarih": "02.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "YAPAY ZEKÂ VE İLETİŞİM FORUMU",
     "link": "https://www.sanayi.gov.tr/medya/haber/yapay-zek%C3%A2-ve-iletisim-forumu",
     "tarih": "01.12.2026",
@@ -466,18 +472,24 @@
     "link": "https://www.sanayi.gov.tr/medya/haber/gebze-teknik-universitesi-mill%C3%AE-teknoloji-atolyesi-acildi",
     "tarih": "26.11.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "PETROKİMYA ALANINDA DEV YATIRIM",
-    "link": "https://www.sanayi.gov.tr/medya/haber/petrokimya-alaninda-dev-yatirim",
-    "tarih": "26.11.2026",
-    "tur": "Haber"
    }
   ]
  },
  "Sanayi ve Teknoloji Bakanlığı|https://www.sanayi.gov.tr/medya/duyurular/liste": {
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
+   {
+    "baslik": "Isparta Sanayi Sicil Belgesi İptal Edilen Firmalar (Kasım 2026)",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#ısparta-sanayi-sicil-belgesi-iptal-edilen-firmalar-kasım-202",
+    "tarih": "02.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Uluslararası Güncel Gelişmeler Forumu Kasım Ayı Etkinlikleri Gerçekleştirildi",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#uluslararası-güncel-gelişmeler-forumu-kasım-ayı-etkinlikleri",
+    "tarih": "02.12.2026",
+    "tur": "Duyuru"
+   },
    {
     "baslik": "Bireysel Danışmanlık Hizmeti Alımı",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#bireysel-danışmanlık-hizmeti-alımı",
@@ -494,18 +506,6 @@
     "baslik": "Kahramanmaraş İlanen Tebligat",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kahramanmaraş-ilanen-tebligat",
     "tarih": "30.11.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Anahtar Dergisi Kasım 2026 Sayısı Yayımlandı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#anahtar-dergisi-kasım-2026-sayısı-yayımlandı",
-    "tarih": "30.11.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Kahramanmaraş İdari Para Cezası Tebliğ Edilemeyen Firma Bilgileri",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kahramanmaraş-idari-para-cezası-tebliğ-edilemeyen-firma-bilg",
-    "tarih": "27.11.2026",
     "tur": "Duyuru"
    }
   ]
