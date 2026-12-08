@@ -199,6 +199,12 @@
   "kategori": "TÜBİTAK",
   "items": [
    {
+    "baslik": "Yıldız Teknik Üniversitesi Milli Teknoloji Atölyesi Kapılarını Açtı",
+    "link": "https://tubitak.gov.tr/tr/haber/yildiz-teknik-universitesi-milli-teknoloji-atolyesi-kapilarini-acti",
+    "tarih": "07.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Gebze Teknik Üniversitesi Millî Teknoloji Atölyesi Düzenlenen Törenle Faaliyete Girdi",
     "link": "https://tubitak.gov.tr/tr/haber/gebze-teknik-universitesi-milli-teknoloji-atolyesi-duzenlenen-torenle-faaliyete-girdi",
     "tarih": "26.11.2026",
@@ -220,12 +226,6 @@
     "baslik": "İlk Kez Düzenlenen Türkiye Bilim İletişimi Zirvesi Yoğun İlgiyle Tamamlandı",
     "link": "https://tubitak.gov.tr/tr/haber/ilk-kez-duzenlenen-turkiye-bilim-iletisimi-zirvesi-yogun-ilgiyle-tamamlandi",
     "tarih": "16.10.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "TÜBİTAK, Ateş Serbest-2026’da En Yeni Teknolojilerini Sergiledi",
-    "link": "https://tubitak.gov.tr/tr/haber/tubitak-ates-serbest-2026da-en-yeni-teknolojilerini-sergiledi",
-    "tarih": "14.10.2026",
     "tur": "Haber"
    }
   ]
@@ -339,6 +339,12 @@
   "kategori": "Kalkınma Ajansları",
   "items": [
    {
+    "baslik": "DOĞAKA, KSÜ’de Sınai Mülkiyet Farkındalık Programına Katıldı | ...",
+    "link": "https://www.dogaka.gov.tr/haber/dogaka-ksu-de-sinai-mulkiyet-farkindalik-programina-katildi/2401",
+    "tarih": "07.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Osmaniye’de Yer Fıstığı Paneli Düzenlendi | ...",
     "link": "https://www.dogaka.gov.tr/haber/osmaniye-de-yer-fistigi-paneli-duzenlendi/2400",
     "tarih": "02.12.2026",
@@ -359,12 +365,6 @@
    {
     "baslik": "ENHANCER PRO Hibe Programları Kahramanmaraş’ta Tanıtıldı | ...",
     "link": "https://www.dogaka.gov.tr/haber/enhancer-pro-hibe-programlari-kahramanmaras-ta-tanitildi/2397",
-    "tarih": "19.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "DOĞAKA, COP31 Kapsamında Düzenlenen “Afet Sonrası Yapıların Kaldırılması ve Atık Yönetimi Stratejileri” Panelinde Yer Aldı |…",
-    "link": "https://www.dogaka.gov.tr/haber/dogaka-cop31-kapsaminda-duzenlenen-afet-sonrasi-yapilarin-kaldirilmasi-ve-atik-yonetimi-stratejileri-panelinde-yer-aldi/2396",
     "tarih": "19.11.2026",
     "tur": "Haber"
    }
@@ -410,6 +410,12 @@
   "items": [
    {
     "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
+    "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-12-07",
+    "tarih": "07.12.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
     "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-11-30",
     "tarih": "30.11.2026",
     "tur": "Haber"
@@ -430,12 +436,6 @@
     "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
     "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-11-10",
     "tarih": "10.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
-    "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-11-02",
-    "tarih": "02.11.2026",
     "tur": "Haber"
    }
   ]
@@ -479,33 +479,33 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
-    "baslik": "Trabzon - Tarihleri Arasında Sanayi Sicil Belgesi İptal Edilen Firmaların Listesi",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#trabzon-tarihleri-arasında-sanayi-sicil-belgesi-iptal-edilen",
-    "tarih": "04.12.2026",
+    "baslik": "Ankara Kalkınma Ajansı Personel Alım İlanı",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#ankara-kalkınma-ajansı-personel-alım-ilanı",
+    "tarih": "07.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "Polatlı Ticaret Odası Organize Sanayi Bölgesi Parselasyon Planı Onayı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#polatlı-ticaret-odası-organize-sanayi-bölgesi-parselasyon-pl",
-    "tarih": "04.12.2026",
+    "baslik": "Gebze (V) Kimya İhtisas OSB İmar Planı Değişikliği",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#gebze-v-kimya-ihtisas-osb-imar-planı-değişikliği",
+    "tarih": "07.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "Erciyes OSB İmar Planı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#erciyes-osb-imar-planı",
-    "tarih": "04.12.2026",
+    "baslik": "OSB'lerde Ön Tahsis Yapılacak Alanlara İlişkin Duyuru (Aralık 2026)",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#osb-lerde-ön-tahsis-yapılacak-alanlara-ilişkin-duyuru-aralık",
+    "tarih": "07.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "Çanakkale İlave İmar Planı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#çanakkale-ilave-imar-planı",
-    "tarih": "04.12.2026",
+    "baslik": "OSB'lerde Arsa Tahsisi Yapılacak Parsellere İlişkin Duyuru (Aralık 2026)",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#osb-lerde-arsa-tahsisi-yapılacak-parsellere-ilişkin-duyuru-a",
+    "tarih": "07.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "Sözleşmeli Bilişim Personeli Sözlü Sınav Başvuru Sonuçlarına İlişkin Duyuru",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#sözleşmeli-bilişim-personeli-sözlü-sınav-başvuru-sonuçlarına",
-    "tarih": "03.12.2026",
+    "baslik": "Makine İhtisas Organize Sanayi Bölgesi Ait İmar Planı Değişikliği Onayı",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#makine-ihtisas-organize-sanayi-bölgesi-ait-imar-planı-değişi",
+    "tarih": "07.12.2026",
     "tur": "Duyuru"
    }
   ]
