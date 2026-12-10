@@ -141,21 +141,21 @@
   "kategori": "Niğde Teknokent",
   "items": [
    {
-    "baslik": "Niğde İl Milli Eğitim Müdürlüğü (KARGEM) ve Ortaöğretim Kurumlarımızı Teknoparkımızda Ağırladık",
-    "link": "https://www.nigdeteknopark.com/2026/12/02/nigde-il-milli-egitim-mudurlugu-kargem-ve-ortaogretim-kurumlarimizi-teknoparkimizda-agirladik/",
-    "tarih": "02.12.2026",
+    "baslik": "Merkezi Araştırma Laboratuvarımızda “Proje Döngüsü, TÜBİTAK Projeleri ve FSMH” Eğitimi Gerçekleştirildi",
+    "link": "https://www.nigdeteknopark.com/2026/12/09/merkezi-arastirma-laboratuvarimizda-proje-dongusu-tubitak-projeleri-ve-fsmh-egitimi-gerceklestirildi/",
+    "tarih": "09.12.2026",
     "tur": "Haber"
    },
    {
-    "baslik": "Türk Silahlı Kuvvetlerini Güçlendirme Vakfı (TSKGV) Mersin Bölge Temsilciliğinden Teknoparkımıza Ziyaret",
-    "link": "https://www.nigdeteknopark.com/2026/11/25/turk-silahli-kuvvetlerini-guclendirme-vakfi-tskgv-mersin-bolge-temsilciliginden-teknoparkimiza-ziyaret/",
-    "tarih": "25.11.2026",
+    "baslik": "Fen Fakültemizde TTO Bilgilendirme Toplantısı Gerçekleştirildi",
+    "link": "https://www.nigdeteknopark.com/2026/12/09/fen-fakultemizde-nigde-teknopark-ve-tto-bilgilendirme-toplantisi-gerceklestirildi/",
+    "tarih": "09.12.2026",
     "tur": "Haber"
    },
    {
-    "baslik": "Niğde’de Savunma Sanayi Yatırım ve Girişimcilik Buluşması Düzenlenecek",
-    "link": "https://www.nigdeteknopark.com/2026/11/19/nigdede-savunma-sanayi-yatirim-ve-girisimcilik-bulusmasi-duzenlenecek/",
-    "tarih": "19.11.2026",
+    "baslik": "Milli Teknoloji Hamlesi Doğrultusunda Savunma Sanayii Ekosistemini Niğde’de Buluşturduk!",
+    "link": "https://www.nigdeteknopark.com/2026/12/09/milli-teknoloji-hamlesi-dogrultusunda-savunma-sanayii-ekosistemini-nigdede-bulusturduk/",
+    "tarih": "09.12.2026",
     "tur": "Haber"
    }
   ]
@@ -163,6 +163,12 @@
  "TÜBİTAK|https://tubitak.gov.tr/tr/duyuru": {
   "kategori": "TÜBİTAK",
   "items": [
+   {
+    "baslik": "1001 - UDAP Ulusal Deprem Araştırmaları Programı Ortak Çağrısı 2026 Yılı Sonuçları Açıklandı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/1001-udap-ulusal-deprem-arastirmalari-programi-ortak-cagrisi-2026-yili-sonuclari-aciklandi",
+    "tarih": "09.12.2026",
+    "tur": "Duyuru"
+   },
    {
     "baslik": "4008-Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programının 5. Çağrısı Yayınlandı",
     "link": "https://tubitak.gov.tr/tr/duyuru/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programinin-5-cagrisi-yayinlandi",
@@ -185,12 +191,6 @@
     "baslik": "1707 - Sipariş Ar-Ge 2026 Yılı 2. Dönem Çağrı Sonuçları Açıklandı",
     "link": "https://tubitak.gov.tr/tr/duyuru/1707-siparis-ar-ge-2026-yili-2-donem-cagri-sonuclari-aciklandi",
     "tarih": "20.11.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "4004-Doğa Eğitimi ve Bilim Okulları Destekleme Programı’nın 20. Dönem Çağrısı Yayınlandı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-destekleme-programinin-20-donem-cagrisi-yayinlandi",
-    "tarih": "13.11.2026",
     "tur": "Duyuru"
    }
   ]
@@ -479,33 +479,33 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "Yalova Makine İhtisas OSB İmar Planı Değişikliği",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#yalova-makine-ihtisas-osb-imar-planı-değişikliği",
+    "tarih": "09.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Nazilli OSB İmar Planı Değişikliği",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#nazilli-osb-imar-planı-değişikliği",
+    "tarih": "09.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Zonguldak Sanayi Sicil Belgesi İptal Olan Firmalar (2026)",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#zonguldak-sanayi-sicil-belgesi-iptal-olan-firmalar-2026-",
+    "tarih": "09.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Zonguldak Sanayi Sicil Belgesi İptal Olan Firmalar (Tümü)",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#zonguldak-sanayi-sicil-belgesi-iptal-olan-firmalar-tümü-",
+    "tarih": "09.12.2026",
+    "tur": "Duyuru"
+   },
+   {
     "baslik": "KOBİ Organize Sanayi Bölgesi İmar Planı Değişikliği Onayı",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kobi-organize-sanayi-bölgesi-imar-planı-değişikliği-onayı",
     "tarih": "08.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Ankara Kalkınma Ajansı Personel Alım İlanı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#ankara-kalkınma-ajansı-personel-alım-ilanı",
-    "tarih": "07.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Gebze (V) Kimya İhtisas OSB İmar Planı Değişikliği",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#gebze-v-kimya-ihtisas-osb-imar-planı-değişikliği",
-    "tarih": "07.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "OSB'lerde Ön Tahsis Yapılacak Alanlara İlişkin Duyuru (Aralık 2026)",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#osb-lerde-ön-tahsis-yapılacak-alanlara-ilişkin-duyuru-aralık",
-    "tarih": "07.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "OSB'lerde Arsa Tahsisi Yapılacak Parsellere İlişkin Duyuru (Aralık 2026)",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#osb-lerde-arsa-tahsisi-yapılacak-parsellere-ilişkin-duyuru-a",
-    "tarih": "07.12.2026",
     "tur": "Duyuru"
    }
   ]
