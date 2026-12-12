@@ -49,6 +49,12 @@
   "kategori": "Mersin Teknokent",
   "items": [
    {
+    "baslik": "MERSİN TEKNOPARK YÖNETİM KURULU TOPLANTISI GERÇEKLEŞTİRİLDİ",
+    "link": "https://www.technoscope.com.tr/teknopark-aralik-yonetim-kurulu-toplantisi/",
+    "tarih": "11.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Mersin Teknopark Olağan Genel Kurul ve Yönetim Kurulu Toplantısı gerçekleştirildi.",
     "link": "https://www.technoscope.com.tr/teknopark-genel-kurul-toplantisi-2026/",
     "tarih": "15.06.2026",
@@ -58,12 +64,6 @@
     "baslik": "Teknoloji Geliştirme Ekosistem Buluşması",
     "link": "https://www.technoscope.com.tr/ekosistem-bulusmasi/",
     "tarih": "12.05.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Mersin Teknopark Firmaları SAHA 2026’da Yerini Aldı.",
-    "link": "https://www.technoscope.com.tr/teknopark-saha/",
-    "tarih": "09.05.2026",
     "tur": "Haber"
    }
   ]
@@ -118,20 +118,20 @@
   "kategori": "Gaziantep OSB Teknokent",
   "items": [
    {
-    "baslik": "Yenilikçi düşünen, çözüm üreten, teknoloji geliştiren ve geleceği tasarlayan mühendislerimiz, sürdürülebilir kalkınmanın ve teknolojik…",
-    "link": "https://www.instagram.com/p/DgigCCoNs6p/",
+    "baslik": "Dijital Dönüşüm Sürecimizde E-İmza Dönemi Başlıyor! 1 Ocak 2027 tarihi itibarıyla aktif hale gelecek e-imza sistemine geçiş süreci…",
+    "link": "https://www.instagram.com/p/Dgw0ynYjaZB/",
     "tarih": "",
     "tur": "Etkinlik"
    },
    {
-    "baslik": "Engelleri birlikte aşıyor, farklılıklarımızla güçleniyoruz. 💙 HKÜ OSB Teknokent olarak herkesin eşit fırsatlara sahip olduğu, erişilebilir…",
-    "link": "https://www.instagram.com/p/Dgee468tjvL/",
+    "baslik": "Genel Müdürümüz İpek Yardım, Gaziantep 4. Organize Sanayi Bölgesi’nde faaliyet gösteren GÜNMAK Güney Değirmen Makina ve Helezon San. Tic.…",
+    "link": "https://www.instagram.com/p/Dguvs7ADX2q/",
     "tarih": "",
     "tur": "Etkinlik"
    },
    {
-    "baslik": "T.C. Sanayi ve Teknoloji Bakanlığı’nın Dünya Bankası desteğiyle yürüttüğü “Türkiye Yeşil Sanayi Projesi” kapsamındaki Yeşil Sanayi…",
-    "link": "https://www.instagram.com/p/DgcW8d4DVXL/",
+    "baslik": "Girişimini ABD pazarına taşımaya hazır mısın? 🌍 Startup Bridge to USA programı başvuruları başladı! Hasan Kalyoncu Üniversitesi ve Bilişim…",
+    "link": "https://www.instagram.com/p/DgrYoPaNubZ/",
     "tarih": "",
     "tur": "Etkinlik"
    }
@@ -339,6 +339,12 @@
   "kategori": "Kalkınma Ajansları",
   "items": [
    {
+    "baslik": "Hatay Turizminin Geleceği İçin Ortak Akıl Buluşması | ...",
+    "link": "https://www.dogaka.gov.tr/haber/hatay-turizminin-gelecegi-icin-ortak-akil-bulusmasi/2402",
+    "tarih": "11.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "DOĞAKA, KSÜ’de Sınai Mülkiyet Farkındalık Programına Katıldı | ...",
     "link": "https://www.dogaka.gov.tr/haber/dogaka-ksu-de-sinai-mulkiyet-farkindalik-programina-katildi/2401",
     "tarih": "07.12.2026",
@@ -360,12 +366,6 @@
     "baslik": "KOBİ’lerin Yeşil Dönüşümüne 3 Milyar TL Destek! | ...",
     "link": "https://www.dogaka.gov.tr/haber/kobi-lerin-yesil-donusumune-3-milyar-tl-destek/2398",
     "tarih": "23.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "ENHANCER PRO Hibe Programları Kahramanmaraş’ta Tanıtıldı | ...",
-    "link": "https://www.dogaka.gov.tr/haber/enhancer-pro-hibe-programlari-kahramanmaras-ta-tanitildi/2397",
-    "tarih": "19.11.2026",
     "tur": "Haber"
    }
   ]
@@ -444,6 +444,12 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "BAKAN KACIR, TBMM GENEL KURULU’NDA KONUŞTU",
+    "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-tbmm-genel-kurulunda-konustu2",
+    "tarih": "10.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "PLATİN GLOBAL 100 ÖDÜLLERİ",
     "link": "https://www.sanayi.gov.tr/medya/haber/platin-global-100-odulleri",
     "tarih": "04.12.2026",
@@ -466,12 +472,6 @@
     "link": "https://www.sanayi.gov.tr/medya/haber/tisk-ortak-yarinlar-2026-odul-toreni",
     "tarih": "02.12.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "ASO 63. KURULUŞ YILI ÖDÜL TÖRENİ",
-    "link": "https://www.sanayi.gov.tr/medya/haber/aso-63-kurulus-yili-odul-toreni",
-    "tarih": "02.12.2026",
-    "tur": "Haber"
    }
   ]
  },
@@ -479,33 +479,33 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
-    "baslik": "Yalova Makine İhtisas OSB İmar Planı Değişikliği",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#yalova-makine-ihtisas-osb-imar-planı-değişikliği",
-    "tarih": "09.12.2026",
+    "baslik": "İZKA Kültür Varlıklarının Korunması ve Yaşatılması Mali Destek Programı İlan Edildi",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#izka-kültür-varlıklarının-korunması-ve-yaşatılması-mali-dest",
+    "tarih": "11.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "Nazilli OSB İmar Planı Değişikliği",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#nazilli-osb-imar-planı-değişikliği",
-    "tarih": "09.12.2026",
+    "baslik": "Basınçlı Ekipmanlar ve Gaz Yakan Cihazlar Teknik Komite Toplantıları Gerçekleştirildi",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#basınçlı-ekipmanlar-ve-gaz-yakan-cihazlar-teknik-komite-topl",
+    "tarih": "11.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "Zonguldak Sanayi Sicil Belgesi İptal Olan Firmalar (2026)",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#zonguldak-sanayi-sicil-belgesi-iptal-olan-firmalar-2026-",
-    "tarih": "09.12.2026",
+    "baslik": "Türkiye İMSAD Sektör Buluşması 2026’da Sanayi Hızlandırma Yasası Değerlendirildi",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#türkiye-imsad-sektör-buluşması-2026-da-sanayi-hızlandırma-ya",
+    "tarih": "11.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "Zonguldak Sanayi Sicil Belgesi İptal Olan Firmalar (Tümü)",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#zonguldak-sanayi-sicil-belgesi-iptal-olan-firmalar-tümü-",
-    "tarih": "09.12.2026",
+    "baslik": "Asansör Sektörü Teknik Komite Toplantısı Gerçekleştirildi",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#asansör-sektörü-teknik-komite-toplantısı-gerçekleştirildi",
+    "tarih": "11.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "KOBİ Organize Sanayi Bölgesi İmar Planı Değişikliği Onayı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kobi-organize-sanayi-bölgesi-imar-planı-değişikliği-onayı",
-    "tarih": "08.12.2026",
+    "baslik": "Tunceli Sanayi Sicil Belge İptali",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#tunceli-sanayi-sicil-belge-iptali",
+    "tarih": "11.12.2026",
     "tur": "Duyuru"
    }
   ]
