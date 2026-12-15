@@ -164,33 +164,33 @@
   "kategori": "TÜBİTAK",
   "items": [
    {
-    "baslik": "1001 - UDAP Ulusal Deprem Araştırmaları Programı Ortak Çağrısı 2026 Yılı Sonuçları Açıklandı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/1001-udap-ulusal-deprem-arastirmalari-programi-ortak-cagrisi-2026-yili-sonuclari-aciklandi",
-    "tarih": "09.12.2026",
+    "baslik": "ERA4Health Ortaklığı 2027 Yılı NanoDiagNCD Çağrısı Açıldı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi",
+    "tarih": "14.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "4008-Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programının 5. Çağrısı Yayınlandı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programinin-5-cagrisi-yayinlandi",
-    "tarih": "03.12.2026",
+    "baslik": "ERDERA 2027 Uluslararası Ortak Çağrısı Açıldı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/erdera-2027-uluslararasi-ortak-cagrisi-acildi",
+    "tarih": "14.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "FutureFoodS 2026 Uluslararası Ortak Çağrısı Açıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/futurefoods-2026-uluslararasi-ortak-cagrisi-acildi",
-    "tarih": "27.11.2026",
+    "baslik": "4004 - Doğa Eğitimi ve Bilim Okulları ile 4005 - Yenilikçi Eğitim Uygulamaları Destek Programları Çağrılarının Başvuru Süresi Uzatıldı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-ile-4005-yenilikci-egitim-uygulamalari-destek-programlari-cagrilarinin-basvuru-suresi-uzatildi",
+    "tarih": "14.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "EUP OHAMR 2027 Yılı Ortak Uluslararası Çağrısı Açıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/eup-ohamr-2027-yili-ortak-uluslararasi-cagrisi-acildi",
-    "tarih": "23.11.2026",
+    "baslik": "2509 TÜBİTAK-Fransa Dışişleri Bakanlığı İkili İşbirliği Programı (Bosphorus) Başvuru Sonuçları Açıklandı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/2509-tubitak-fransa-disisleri-bakanligi-ikili-isbirligi-programi-bosphorus-basvuru-sonuclari-aciklandi",
+    "tarih": "14.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "1707 - Sipariş Ar-Ge 2026 Yılı 2. Dönem Çağrı Sonuçları Açıklandı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/1707-siparis-ar-ge-2026-yili-2-donem-cagri-sonuclari-aciklandi",
-    "tarih": "20.11.2026",
+    "baslik": "2566 TÜBİTAK-Çin Ulusal Doğa Bilimleri Vakfı (NSFC) İkili İşbirliği Programı 2026 Yılı Çağrısı Başvuru Sonuçları Açıklandı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/2566-tubitak-cin-ulusal-doga-bilimleri-vakfi-nsfc-ikili-isbirligi-programi-2026-yili-cagrisi-basvuru-sonuclari-aciklandi",
+    "tarih": "14.12.2026",
     "tur": "Duyuru"
    }
   ]
@@ -198,6 +198,12 @@
  "TÜBİTAK|https://tubitak.gov.tr/tr/haberler": {
   "kategori": "TÜBİTAK",
   "items": [
+   {
+    "baslik": "TÜBİTAK ve Halkbank İş Birliğiyle Düzenlenen HackAntarktika’da Kazanan Belli Oldu",
+    "link": "https://tubitak.gov.tr/tr/haber/tubitak-ve-halkbank-birligiyle-duzenlenen-hackantarktikada-kazanan-belli-oldu",
+    "tarih": "14.12.2026",
+    "tur": "Haber"
+   },
    {
     "baslik": "Yıldız Teknik Üniversitesi Milli Teknoloji Atölyesi Kapılarını Açtı",
     "link": "https://tubitak.gov.tr/tr/haber/yildiz-teknik-universitesi-milli-teknoloji-atolyesi-kapilarini-acti",
@@ -220,12 +226,6 @@
     "baslik": "2026 Yılı “Üniversitelerin Alan Bazında Yetkinlik Analizi” Açıklandı",
     "link": "https://tubitak.gov.tr/tr/haber/2026-yili-universitelerin-alan-bazinda-yetkinlik-analizi-aciklandi",
     "tarih": "23.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "İlk Kez Düzenlenen Türkiye Bilim İletişimi Zirvesi Yoğun İlgiyle Tamamlandı",
-    "link": "https://tubitak.gov.tr/tr/haber/ilk-kez-duzenlenen-turkiye-bilim-iletisimi-zirvesi-yogun-ilgiyle-tamamlandi",
-    "tarih": "16.10.2026",
     "tur": "Haber"
    }
   ]
@@ -410,6 +410,12 @@
   "items": [
    {
     "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
+    "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-12-14",
+    "tarih": "14.12.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
     "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-12-07",
     "tarih": "07.12.2026",
     "tur": "Haber"
@@ -430,12 +436,6 @@
     "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
     "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-11-16",
     "tarih": "16.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
-    "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-11-10",
-    "tarih": "10.11.2026",
     "tur": "Haber"
    }
   ]
@@ -479,6 +479,12 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "Döküm ve Kimya Sektörleri Düşük Karbonlu Yol Haritası (LCP) Çalışmaları Başladı",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#döküm-ve-kimya-sektörleri-düşük-karbonlu-yol-haritası-lcp-ça",
+    "tarih": "11.12.2026",
+    "tur": "Duyuru"
+   },
+   {
     "baslik": "İZKA Kültür Varlıklarının Korunması ve Yaşatılması Mali Destek Programı İlan Edildi",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#izka-kültür-varlıklarının-korunması-ve-yaşatılması-mali-dest",
     "tarih": "11.12.2026",
@@ -499,12 +505,6 @@
    {
     "baslik": "Asansör Sektörü Teknik Komite Toplantısı Gerçekleştirildi",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#asansör-sektörü-teknik-komite-toplantısı-gerçekleştirildi",
-    "tarih": "11.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Tunceli Sanayi Sicil Belge İptali",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#tunceli-sanayi-sicil-belge-iptali",
     "tarih": "11.12.2026",
     "tur": "Duyuru"
    }
