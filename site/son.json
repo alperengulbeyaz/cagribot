@@ -3,21 +3,21 @@
   "kategori": "Adana Teknokent",
   "items": [
    {
-    "baslik": "Dijital Dönüşüm Yol Haritası ve Teşvik Fırsatları Webinarı",
-    "link": "https://cukurovateknokent.com/dijital-donusum-yol-haritasi-ve-tesvik-firsatlari-webinari/",
-    "tarih": "26.10.2026",
+    "baslik": "BIGG4FUTURE 2027/1 Başvuruları Devam Ediyor",
+    "link": "https://cukurovateknokent.com/bigg4future-2027-1-basvurulari-devam-ediyor/",
+    "tarih": "10.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "GDG ADANA INFO SESSION ETKİNLİK DUYURUSU",
-    "link": "https://cukurovateknokent.com/gdg-adana-info-session-etkinlik-duyurusu/",
-    "tarih": "21.10.2026",
+    "baslik": "DevFest 2026 Sponsorluğu",
+    "link": "https://cukurovateknokent.com/devfest-2026-sponsorlugu/",
+    "tarih": "08.12.2026",
     "tur": "Duyuru"
    },
    {
-    "baslik": "BIGG4FUTURE 2026/2 Proje Sunumu Eğitimi",
-    "link": "https://cukurovateknokent.com/bigg4future-2026-2-proje-sunumu-egitimi/",
-    "tarih": "15.10.2026",
+    "baslik": "BIGG4FUTURE 2027/1 Başvuruları Başladı",
+    "link": "https://cukurovateknokent.com/bigg4future-2027-1-basvurulari-basladi/",
+    "tarih": "03.11.2026",
     "tur": "Duyuru"
    }
   ]
@@ -26,21 +26,21 @@
   "kategori": "Adana Teknokent",
   "items": [
    {
-    "baslik": "TechGreen DemoDay’de Üçüncülük Başarısı",
-    "link": "https://cukurovateknokent.com/techgreen-demodayde-ucunculuk-basarisi/",
-    "tarih": "26.11.2026",
+    "baslik": "DevFest 2026",
+    "link": "https://cukurovateknokent.com/devfest-2026/",
+    "tarih": "11.12.2026",
     "tur": "Haber"
    },
    {
-    "baslik": "GDG Adana Toplantısı 3",
-    "link": "https://cukurovateknokent.com/gdg-adana-toplantisi-3/",
-    "tarih": "09.11.2026",
+    "baslik": "Python 101 Eğitimi",
+    "link": "https://cukurovateknokent.com/python-101-egitimi/",
+    "tarih": "06.12.2026",
     "tur": "Haber"
    },
    {
-    "baslik": "GDG Adana Toplantısı 2",
-    "link": "https://cukurovateknokent.com/gdg-adana-toplantisi-2/",
-    "tarih": "30.10.2026",
+    "baslik": "GDG Adana Toplantısı 4",
+    "link": "https://cukurovateknokent.com/gdg-adana-toplantisi-4/",
+    "tarih": "29.11.2026",
     "tur": "Haber"
    }
   ]
@@ -164,6 +164,24 @@
   "kategori": "TÜBİTAK",
   "items": [
    {
+    "baslik": "IRA-SME 39. Çağrısı Başvuruya Açıldı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi",
+    "tarih": "21.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "EUREKA – CELTIC-NEXT 2027 Bahar Çağrısı Açıldı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi",
+    "tarih": "21.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/2523-tubitak-kore-ulusal-arastirma-vakfi-nrf-ikili-isbirligi-programi-basvuru-sonuclari-aciklandi",
+    "tarih": "21.12.2026",
+    "tur": "Duyuru"
+   },
+   {
     "baslik": "2232-A Uluslararası Lider Araştırmacılar Programı ve 2232-B Uluslararası Genç Araştırmacılar Programı 2026 Yılı Çağrıları Açıldı",
     "link": "https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi",
     "tarih": "15.12.2026",
@@ -174,30 +192,18 @@
     "link": "https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi",
     "tarih": "14.12.2026",
     "tur": "Duyuru"
-   },
-   {
-    "baslik": "ERDERA 2027 Uluslararası Ortak Çağrısı Açıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/erdera-2027-uluslararasi-ortak-cagrisi-acildi",
-    "tarih": "14.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "4004 - Doğa Eğitimi ve Bilim Okulları ile 4005 - Yenilikçi Eğitim Uygulamaları Destek Programları Çağrılarının Başvuru Süresi Uzatıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-ile-4005-yenilikci-egitim-uygulamalari-destek-programlari-cagrilarinin-basvuru-suresi-uzatildi",
-    "tarih": "14.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "2509 TÜBİTAK-Fransa Dışişleri Bakanlığı İkili İşbirliği Programı (Bosphorus) Başvuru Sonuçları Açıklandı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/2509-tubitak-fransa-disisleri-bakanligi-ikili-isbirligi-programi-bosphorus-basvuru-sonuclari-aciklandi",
-    "tarih": "14.12.2026",
-    "tur": "Duyuru"
    }
   ]
  },
  "TÜBİTAK|https://tubitak.gov.tr/tr/haberler": {
   "kategori": "TÜBİTAK",
   "items": [
+   {
+    "baslik": "TÜBİTAK Bursları Artırıldı",
+    "link": "https://tubitak.gov.tr/tr/haber/tubitak-burslari-artirildi-2",
+    "tarih": "21.12.2026",
+    "tur": "Haber"
+   },
    {
     "baslik": "TÜBİTAK ve Halkbank İş Birliğiyle Düzenlenen HackAntarktika’da Kazanan Belli Oldu",
     "link": "https://tubitak.gov.tr/tr/haber/tubitak-ve-halkbank-birligiyle-duzenlenen-hackantarktikada-kazanan-belli-oldu",
@@ -220,12 +226,6 @@
     "baslik": "TÜBİTAK ile Suudi Arabistan Savunma Geliştirme Genel Kurumu Arasında Ar-Ge İş Birliği",
     "link": "https://tubitak.gov.tr/tr/haber/tubitak-ile-suudi-arabistan-savunma-gelistirme-genel-kurumu-arasinda-ar-ge-birligi",
     "tarih": "26.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "2026 Yılı “Üniversitelerin Alan Bazında Yetkinlik Analizi” Açıklandı",
-    "link": "https://tubitak.gov.tr/tr/haber/2026-yili-universitelerin-alan-bazinda-yetkinlik-analizi-aciklandi",
-    "tarih": "23.11.2026",
     "tur": "Haber"
    }
   ]
@@ -339,6 +339,12 @@
   "kategori": "Kalkınma Ajansları",
   "items": [
    {
+    "baslik": "Hasanbeyli’de Kadın Emeğiyle Salep Üretimi Başlıyor | ...",
+    "link": "https://www.dogaka.gov.tr/haber/hasanbeyli-de-kadin-emegiyle-salep-uretimi-basliyor/2404",
+    "tarih": "21.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "İTSO Yönetim Kurulu Üyelerine Ziyaret | ...",
     "link": "https://www.dogaka.gov.tr/haber/itso-yonetim-kurulu-uyelerine-ziyaret/2403",
     "tarih": "18.12.2026",
@@ -360,12 +366,6 @@
     "baslik": "Osmaniye’de Yer Fıstığı Paneli Düzenlendi | ...",
     "link": "https://www.dogaka.gov.tr/haber/osmaniye-de-yer-fistigi-paneli-duzenlendi/2400",
     "tarih": "02.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Geleceği şekillendiren, her nesle umut ve bilgiyle ışık tutan tüm öğretmenlerimizin Öğretmenler Günü kutlu olsun! | ...",
-    "link": "https://www.dogaka.gov.tr/haber/gelecegi-sekillendiren-her-nesle-umut-ve-bilgiyle-isik-tutan-tum-ogretmenlerimizin-ogretmenler-gunu-kutlu-olsun/2399",
-    "tarih": "24.11.2026",
     "tur": "Haber"
    }
   ]
@@ -410,6 +410,12 @@
   "items": [
    {
     "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
+    "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-12-21",
+    "tarih": "21.12.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
     "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-12-14",
     "tarih": "14.12.2026",
     "tur": "Haber"
@@ -430,12 +436,6 @@
     "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
     "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-11-23",
     "tarih": "23.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Türk Savunma Sanayiinde Bu Hafta Neler Oldu?",
-    "link": "https://www.ssb.gov.tr/haber/turk-savunma-sanayiinde-bu-hafta-neler-oldu-2026-11-16",
-    "tarih": "16.11.2026",
     "tur": "Haber"
    }
   ]
