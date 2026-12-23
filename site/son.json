@@ -118,6 +118,12 @@
   "kategori": "Gaziantep OSB Teknokent",
   "items": [
    {
+    "baslik": "Tebrikler TAON Robotics! 🎉 Teknokentimiz bünyesinde faaliyet gösteren TAON Robotics, “MeteX Otonom Hizmet Robotu” projesiyle KOSGEB…",
+    "link": "https://www.instagram.com/p/DhP8SEUN_SC/",
+    "tarih": "",
+    "tur": "Etkinlik"
+   },
+   {
     "baslik": "Gaziantep Sanayi Odası (GSO) tarafından düzenlenen 2026 Gaziantep’in Yıldızları Ödül Töreni, il protokolü, sanayiciler ve iş dünyası…",
     "link": "https://www.instagram.com/p/DhDV66CjUIC/",
     "tarih": "",
@@ -128,12 +134,6 @@
     "link": "https://www.instagram.com/p/DhCtshWNi2J/",
     "tarih": "",
     "tur": "Etkinlik"
-   },
-   {
-    "baslik": "GELECEĞİ BİRLİKTE TASARLIYORUZ Bugünün Öğrencileri, Yarının Teknoloji Üreticileri HKÜ OSB Teknokent Genel Müdürümüz İpek Yardım, Gaziantep…",
-    "link": "https://www.instagram.com/p/DhAz5-wDWxq/",
-    "tarih": "",
-    "tur": "Etkinlik"
    }
   ]
  },
@@ -141,20 +141,20 @@
   "kategori": "Niğde Teknokent",
   "items": [
    {
+    "baslik": "BİGG 2027-1 Niğde Katılımcılarımızla Bir Araya Geldik.",
+    "link": "https://www.nigdeteknopark.com/2026/12/22/bigg-2027-1-nigde-katilimcilarimizla-bir-araya-geldik/",
+    "tarih": "22.12.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "“Tech QyzPU – Niğde Hack: Yapay Zekâ ve Sosyal Çözümler” Hackathonu Başarıyla Sona Erdi.",
+    "link": "https://www.nigdeteknopark.com/2026/12/22/tech-qyzpu-nigde-hack-yapay-zeka-ve-sosyal-cozumler-hackathonu-basariyla-sona-erdi/",
+    "tarih": "22.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Merkezi Araştırma Laboratuvarımızda “Proje Döngüsü, TÜBİTAK Projeleri ve FSMH” Eğitimi Gerçekleştirildi",
     "link": "https://www.nigdeteknopark.com/2026/12/09/merkezi-arastirma-laboratuvarimizda-proje-dongusu-tubitak-projeleri-ve-fsmh-egitimi-gerceklestirildi/",
-    "tarih": "09.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Fen Fakültemizde TTO Bilgilendirme Toplantısı Gerçekleştirildi",
-    "link": "https://www.nigdeteknopark.com/2026/12/09/fen-fakultemizde-nigde-teknopark-ve-tto-bilgilendirme-toplantisi-gerceklestirildi/",
-    "tarih": "09.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Milli Teknoloji Hamlesi Doğrultusunda Savunma Sanayii Ekosistemini Niğde’de Buluşturduk!",
-    "link": "https://www.nigdeteknopark.com/2026/12/09/milli-teknoloji-hamlesi-dogrultusunda-savunma-sanayii-ekosistemini-nigdede-bulusturduk/",
     "tarih": "09.12.2026",
     "tur": "Haber"
    }
@@ -339,6 +339,12 @@
   "kategori": "Kalkınma Ajansları",
   "items": [
    {
+    "baslik": "2027 Yılı Çalışma Programımızla Bölgesel Kalkınma Hedeflerimizi Şekillendiriyoruz | ...",
+    "link": "https://www.dogaka.gov.tr/haber/2027-yd-ld-g-ald-eџma-programd-md-zla-bg-lgesel-kalkd-nma-hedeflerimizi-eћekillendiriyoruz/2405",
+    "tarih": "23.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Hasanbeyli’de Kadın Emeğiyle Salep Üretimi Başlıyor | ...",
     "link": "https://www.dogaka.gov.tr/haber/hasanbeyli-de-kadin-emegiyle-salep-uretimi-basliyor/2404",
     "tarih": "21.12.2026",
@@ -360,12 +366,6 @@
     "baslik": "DOĞAKA, KSÜ’de Sınai Mülkiyet Farkındalık Programına Katıldı | ...",
     "link": "https://www.dogaka.gov.tr/haber/dogaka-ksu-de-sinai-mulkiyet-farkindalik-programina-katildi/2401",
     "tarih": "07.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Osmaniye’de Yer Fıstığı Paneli Düzenlendi | ...",
-    "link": "https://www.dogaka.gov.tr/haber/osmaniye-de-yer-fistigi-paneli-duzenlendi/2400",
-    "tarih": "02.12.2026",
     "tur": "Haber"
    }
   ]
@@ -444,6 +444,12 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "“TÜRKİYESİZ MADE IN EU STRATEJİK BİR HATA”",
+    "link": "https://www.sanayi.gov.tr/medya/haber/turkiyesiz-made-in-eu-stratejik-bir-hata",
+    "tarih": "22.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "BAKAN KACIR, HASAT 2026 PROGRAMINA KATILDI",
     "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-hasat-2026-programina-katildi",
     "tarih": "18.12.2026",
@@ -466,18 +472,18 @@
     "link": "https://www.sanayi.gov.tr/medya/haber/halkbank-genciz-zirvesi-2026",
     "tarih": "04.12.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "YÜKSELEN TÜRKİYE ZİRVESİ: TEKNOLOJİ-SANAYİ-SAVUNMA",
-    "link": "https://www.sanayi.gov.tr/medya/haber/yukselen-turkiye-zirvesi-teknolojisanayisavunma",
-    "tarih": "04.12.2026",
-    "tur": "Haber"
    }
   ]
  },
  "Sanayi ve Teknoloji Bakanlığı|https://www.sanayi.gov.tr/medya/duyurular/liste": {
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
+   {
+    "baslik": "Kahramanmaraş İdari Para Cezası Tebliğ Edilemeyen Firma Bilgileri",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kahramanmaraş-idari-para-cezası-tebliğ-edilemeyen-firma-bilg",
+    "tarih": "22.12.2026",
+    "tur": "Duyuru"
+   },
    {
     "baslik": "Sürdürülebilirlik Günleri 17’nci Toplantısı Gerçekleştirildi",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#sürdürülebilirlik-günleri-17-nci-toplantısı-gerçekleştirildi",
@@ -499,12 +505,6 @@
    {
     "baslik": "Adana Hacı Sabancı OSB İlave ve Değişiklik İmar Planı",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#adana-hacı-sabancı-osb-ilave-ve-değişiklik-imar-planı",
-    "tarih": "16.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Bartın Sanayi Sicil Belge İptalleri",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#bartın-sanayi-sicil-belge-iptalleri",
     "tarih": "16.12.2026",
     "tur": "Duyuru"
    }
