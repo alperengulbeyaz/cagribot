@@ -444,6 +444,12 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "BAKAN KACIR İSTANBUL’DA SANAYİCİLERLE BULUŞTU",
+    "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-istanbulda-sanayicilerle-bulustu",
+    "tarih": "23.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "“TÜRKİYESİZ MADE IN EU STRATEJİK BİR HATA”",
     "link": "https://www.sanayi.gov.tr/medya/haber/turkiyesiz-made-in-eu-stratejik-bir-hata",
     "tarih": "22.12.2026",
@@ -466,18 +472,24 @@
     "link": "https://www.sanayi.gov.tr/medya/haber/platin-global-100-odulleri",
     "tarih": "04.12.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "HALKBANK GENÇİZ ZİRVESİ 2026",
-    "link": "https://www.sanayi.gov.tr/medya/haber/halkbank-genciz-zirvesi-2026",
-    "tarih": "04.12.2026",
-    "tur": "Haber"
    }
   ]
  },
  "Sanayi ve Teknoloji Bakanlığı|https://www.sanayi.gov.tr/medya/duyurular/liste": {
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
+   {
+    "baslik": "Çanakkale OSB 1/5000 Nazım ve 1/1000 Ölçekli İmar Planı",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#çanakkale-osb-1-5000-nazım-ve-1-1000-ölçekli-imar-planı",
+    "tarih": "24.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Yerli Malı Tebliği Eğitimi Gerçekleştirildi",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#yerli-malı-tebliği-eğitimi-gerçekleştirildi",
+    "tarih": "23.12.2026",
+    "tur": "Duyuru"
+   },
    {
     "baslik": "Kahramanmaraş İdari Para Cezası Tebliğ Edilemeyen Firma Bilgileri",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kahramanmaraş-idari-para-cezası-tebliğ-edilemeyen-firma-bilg",
@@ -494,18 +506,6 @@
     "baslik": "Motorlu Araçlar Teknik Komite Toplantısı Gerçekleştirildi.",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#motorlu-araçlar-teknik-komite-toplantısı-gerçekleştirildi-",
     "tarih": "18.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "T.C. İpekyolu Kalkınma Ajansı Personel Alım İlanı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#t-c-ipekyolu-kalkınma-ajansı-personel-alım-ilanı",
-    "tarih": "17.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Adana Hacı Sabancı OSB İlave ve Değişiklik İmar Planı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#adana-hacı-sabancı-osb-ilave-ve-değişiklik-imar-planı",
-    "tarih": "16.12.2026",
     "tur": "Duyuru"
    }
   ]
