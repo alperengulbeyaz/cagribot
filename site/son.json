@@ -164,6 +164,18 @@
   "kategori": "TÜBİTAK",
   "items": [
    {
+    "baslik": "2568 TÜBİTAK-Çin Bilimler Akademisi (CAS) İkili İşbirliği Programı 2026 Yılı Başvuru Sonuçları Açıklandı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/2568-tubitak-cin-bilimler-akademisi-cas-ikili-isbirligi-programi-2026-yili-basvuru-sonuclari-aciklandi",
+    "tarih": "24.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "1007 Programı Görünmezlik Yeteneği (GÖLGE) Projesi Çağrısı Açıldı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/1007-programi-gorunmezlik-yetenegi-golge-projesi-cagrisi-acildi",
+    "tarih": "24.12.2026",
+    "tur": "Duyuru"
+   },
+   {
     "baslik": "IRA-SME 39. Çağrısı Başvuruya Açıldı",
     "link": "https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi",
     "tarih": "21.12.2026",
@@ -179,18 +191,6 @@
     "baslik": "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı",
     "link": "https://tubitak.gov.tr/tr/duyuru/2523-tubitak-kore-ulusal-arastirma-vakfi-nrf-ikili-isbirligi-programi-basvuru-sonuclari-aciklandi",
     "tarih": "21.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "2232-A Uluslararası Lider Araştırmacılar Programı ve 2232-B Uluslararası Genç Araştırmacılar Programı 2026 Yılı Çağrıları Açıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi",
-    "tarih": "15.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "ERA4Health Ortaklığı 2027 Yılı NanoDiagNCD Çağrısı Açıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi",
-    "tarih": "14.12.2026",
     "tur": "Duyuru"
    }
   ]
@@ -444,7 +444,7 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
-    "baslik": "BAKAN KACIR İSTANBUL’DA SANAYİCİLERLE BULUŞTU",
+    "baslik": "BAKAN KACIR, İSTANBUL’DA SANAYİCİLERLE BULUŞTU",
     "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-istanbulda-sanayicilerle-bulustu",
     "tarih": "23.12.2026",
     "tur": "Haber"
@@ -479,8 +479,20 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
-    "baslik": "Çanakkale OSB 1/5000 Nazım ve 1/1000 Ölçekli İmar Planı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#çanakkale-osb-1-5000-nazım-ve-1-1000-ölçekli-imar-planı",
+    "baslik": "Diyarbakır OSB İmar Planı Değişikliği",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#diyarbakır-osb-imar-planı-değişikliği",
+    "tarih": "25.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Denizli Deri İhtisas ve Karma OSB 1/5000 Nazım ve 1/1000 Ölçekli İmar Planı Değişikliği Onayı",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#denizli-deri-ihtisas-ve-karma-osb-1-5000-nazım-ve-1-1000-ölç",
+    "tarih": "25.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Yalıboyu OSB 1/5000 Nazım ve 1/1000 Ölçekli İmar Planı",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#yalıboyu-osb-1-5000-nazım-ve-1-1000-ölçekli-imar-planı",
     "tarih": "24.12.2026",
     "tur": "Duyuru"
    },
@@ -494,18 +506,6 @@
     "baslik": "Kahramanmaraş İdari Para Cezası Tebliğ Edilemeyen Firma Bilgileri",
     "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#kahramanmaraş-idari-para-cezası-tebliğ-edilemeyen-firma-bilg",
     "tarih": "22.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Sürdürülebilirlik Günleri 17’nci Toplantısı Gerçekleştirildi",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#sürdürülebilirlik-günleri-17-nci-toplantısı-gerçekleştirildi",
-    "tarih": "21.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Motorlu Araçlar Teknik Komite Toplantısı Gerçekleştirildi.",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#motorlu-araçlar-teknik-komite-toplantısı-gerçekleştirildi-",
-    "tarih": "18.12.2026",
     "tur": "Duyuru"
    }
   ]
