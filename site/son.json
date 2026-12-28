@@ -26,6 +26,12 @@
   "kategori": "Adana Teknokent",
   "items": [
    {
+    "baslik": "BIGG4FUTURE 2027/1 Açılış ve Tanışma Toplantısı",
+    "link": "https://cukurovateknokent.com/bigg4future-2027-1-acilis-ve-tanisma-toplantisi/",
+    "tarih": "25.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "DevFest 2026",
     "link": "https://cukurovateknokent.com/devfest-2026/",
     "tarih": "11.12.2026",
@@ -35,12 +41,6 @@
     "baslik": "Python 101 Eğitimi",
     "link": "https://cukurovateknokent.com/python-101-egitimi/",
     "tarih": "06.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "GDG Adana Toplantısı 4",
-    "link": "https://cukurovateknokent.com/gdg-adana-toplantisi-4/",
-    "tarih": "29.11.2026",
     "tur": "Haber"
    }
   ]
@@ -118,20 +118,20 @@
   "kategori": "Gaziantep OSB Teknokent",
   "items": [
    {
+    "baslik": "Avrupa Birliği (AB) ve Alman Federal Ekonomik İşbirliği ve Kalkınma Bakanlığı (BMZ) tarafından ortaklaşa finanse edilen, Alman Uluslararası…",
+    "link": "https://www.instagram.com/p/DhYd7VxjjQS/",
+    "tarih": "",
+    "tur": "Etkinlik"
+   },
+   {
+    "baslik": "Gazi Mustafa Kemal Atatürk’ün izinde, Gaziantep’in kurtuluş mücadelesini saygı ve gururla anıyoruz. 25 Aralık, yalnızca bir kurtuluş günü…",
+    "link": "https://www.instagram.com/p/DhVqtg1OCxv/",
+    "tarih": "",
+    "tur": "Etkinlik"
+   },
+   {
     "baslik": "Tebrikler TAON Robotics! 🎉 Teknokentimiz bünyesinde faaliyet gösteren TAON Robotics, “MeteX Otonom Hizmet Robotu” projesiyle KOSGEB…",
     "link": "https://www.instagram.com/p/DhP8SEUN_SC/",
-    "tarih": "",
-    "tur": "Etkinlik"
-   },
-   {
-    "baslik": "Gaziantep Sanayi Odası (GSO) tarafından düzenlenen 2026 Gaziantep’in Yıldızları Ödül Töreni, il protokolü, sanayiciler ve iş dünyası…",
-    "link": "https://www.instagram.com/p/DhDV66CjUIC/",
-    "tarih": "",
-    "tur": "Etkinlik"
-   },
-   {
-    "baslik": "💫Bozatlı Tekstil Halı Sanayi ve Ticaret A.Ş. Bilgi Teknolojileri ve Yazılım Şubesi Bilgi İşlem Müdürü Hakan Furkan Demir, Genel Müdürümüz…",
-    "link": "https://www.instagram.com/p/DhCtshWNi2J/",
     "tarih": "",
     "tur": "Etkinlik"
    }
@@ -199,6 +199,12 @@
   "kategori": "TÜBİTAK",
   "items": [
    {
+    "baslik": "Düzce Üniversitesi Milli Teknoloji Atölyesi’nin Açılışı Gerçekleştirildi",
+    "link": "https://tubitak.gov.tr/tr/haber/duzce-universitesi-milli-teknoloji-atolyesinin-acilisi-gerceklestirildi",
+    "tarih": "26.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "TÜBİTAK Bursları Artırıldı",
     "link": "https://tubitak.gov.tr/tr/haber/tubitak-burslari-artirildi-2",
     "tarih": "21.12.2026",
@@ -219,12 +225,6 @@
    {
     "baslik": "Gebze Teknik Üniversitesi Millî Teknoloji Atölyesi Düzenlenen Törenle Faaliyete Girdi",
     "link": "https://tubitak.gov.tr/tr/haber/gebze-teknik-universitesi-milli-teknoloji-atolyesi-duzenlenen-torenle-faaliyete-girdi",
-    "tarih": "26.11.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "TÜBİTAK ile Suudi Arabistan Savunma Geliştirme Genel Kurumu Arasında Ar-Ge İş Birliği",
-    "link": "https://tubitak.gov.tr/tr/haber/tubitak-ile-suudi-arabistan-savunma-gelistirme-genel-kurumu-arasinda-ar-ge-birligi",
     "tarih": "26.11.2026",
     "tur": "Haber"
    }
@@ -339,6 +339,12 @@
   "kategori": "Kalkınma Ajansları",
   "items": [
    {
+    "baslik": "MÜSİAD’dan DOĞAKA’ya Ziyaret | ...",
+    "link": "https://www.dogaka.gov.tr/haber/musiad-dan-dogaka-ya-ziyaret/2406",
+    "tarih": "25.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "2027 Yılı Çalışma Programımızla Bölgesel Kalkınma Hedeflerimizi Şekillendiriyoruz | ...",
     "link": "https://www.dogaka.gov.tr/haber/2027-yd-ld-g-ald-eџma-programd-md-zla-bg-lgesel-kalkd-nma-hedeflerimizi-eћekillendiriyoruz/2405",
     "tarih": "23.12.2026",
@@ -360,12 +366,6 @@
     "baslik": "Hatay Turizminin Geleceği İçin Ortak Akıl Buluşması | ...",
     "link": "https://www.dogaka.gov.tr/haber/hatay-turizminin-gelecegi-icin-ortak-akil-bulusmasi/2402",
     "tarih": "11.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "DOĞAKA, KSÜ’de Sınai Mülkiyet Farkındalık Programına Katıldı | ...",
-    "link": "https://www.dogaka.gov.tr/haber/dogaka-ksu-de-sinai-mulkiyet-farkindalik-programina-katildi/2401",
-    "tarih": "07.12.2026",
     "tur": "Haber"
    }
   ]
@@ -444,6 +444,18 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "DÜZCE’DE VOLTA MOTOR MAGNEZYUM DÖKÜM TESİSİ AÇILDI",
+    "link": "https://www.sanayi.gov.tr/medya/haber/duzcede-volta-motor-magnezyum-dokum-tesisi-acildi",
+    "tarih": "25.12.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "DÜZCE ÜNİVERSİTESİ MİLLÎ TEKNOLOJİ ATÖLYESİ AÇILDI",
+    "link": "https://www.sanayi.gov.tr/medya/haber/duzce-universitesi-mill%C3%AE-teknoloji-atolyesi-acildi",
+    "tarih": "25.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "BAKAN KACIR, İSTANBUL’DA SANAYİCİLERLE BULUŞTU",
     "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-istanbulda-sanayicilerle-bulustu",
     "tarih": "23.12.2026",
@@ -459,18 +471,6 @@
     "baslik": "BAKAN KACIR, HASAT 2026 PROGRAMINA KATILDI",
     "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-hasat-2026-programina-katildi",
     "tarih": "18.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "BAKAN KACIR, TBMM GENEL KURULU’NDA KONUŞTU",
-    "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-tbmm-genel-kurulunda-konustu2",
-    "tarih": "10.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "PLATİN GLOBAL 100 ÖDÜLLERİ",
-    "link": "https://www.sanayi.gov.tr/medya/haber/platin-global-100-odulleri",
-    "tarih": "04.12.2026",
     "tur": "Haber"
    }
   ]
