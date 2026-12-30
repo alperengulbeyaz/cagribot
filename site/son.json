@@ -199,6 +199,18 @@
   "kategori": "TÜBİTAK",
   "items": [
    {
+    "baslik": "2026 TÜBİTAK Bilim, Özel, Hizmet ve Teşvik Ödülleri Verildi",
+    "link": "https://tubitak.gov.tr/tr/haber/2026-tubitak-bilim-ozel-hizmet-ve-tesvik-odulleri-verildi",
+    "tarih": "29.12.2026",
+    "tur": "Haber"
+   },
+   {
+    "baslik": "2026 Yılı TÜBİTAK Bilim, Özel, Hizmet ve Teşvik Ödülleri Açıklandı",
+    "link": "https://tubitak.gov.tr/tr/haber/2026-yili-tubitak-bilim-ozel-hizmet-ve-tesvik-odulleri-aciklandi",
+    "tarih": "29.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "Düzce Üniversitesi Milli Teknoloji Atölyesi’nin Açılışı Gerçekleştirildi",
     "link": "https://tubitak.gov.tr/tr/haber/duzce-universitesi-milli-teknoloji-atolyesinin-acilisi-gerceklestirildi",
     "tarih": "26.12.2026",
@@ -215,24 +227,18 @@
     "link": "https://tubitak.gov.tr/tr/haber/tubitak-ve-halkbank-birligiyle-duzenlenen-hackantarktikada-kazanan-belli-oldu",
     "tarih": "14.12.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "Yıldız Teknik Üniversitesi Milli Teknoloji Atölyesi Kapılarını Açtı",
-    "link": "https://tubitak.gov.tr/tr/haber/yildiz-teknik-universitesi-milli-teknoloji-atolyesi-kapilarini-acti",
-    "tarih": "07.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "Gebze Teknik Üniversitesi Millî Teknoloji Atölyesi Düzenlenen Törenle Faaliyete Girdi",
-    "link": "https://tubitak.gov.tr/tr/haber/gebze-teknik-universitesi-milli-teknoloji-atolyesi-duzenlenen-torenle-faaliyete-girdi",
-    "tarih": "26.11.2026",
-    "tur": "Haber"
    }
   ]
  },
  "KOSGEB|https://www.kosgeb.gov.tr/site/tr/genel/liste/2/duyurular": {
   "kategori": "KOSGEB",
   "items": [
+   {
+    "baslik": "İdari Hizmet Sözleşmeli Destek Elemanı Yerleştirme Sonuçları ve Atama Belgeleri Hakkında Duyuru",
+    "link": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9515/idari-hizmet-sozlesmeli-destek-elemani-yerlestirme-sonuclari-ve-atama-belgeleri-hakkinda-duyuru",
+    "tarih": "29.12.2026",
+    "tur": "Duyuru"
+   },
    {
     "baslik": "\"TURKCHEM AZERBAIJAN 2027 SERGİSİ\" DUYURUSU",
     "link": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9469/turkchem-azerbaijan-2027-sergisi-duyurusu",
@@ -255,12 +261,6 @@
     "baslik": "TechnoXian World Cup 2026 Yarışması",
     "link": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9422/technoxian-world-cup-2026-yarismasi",
     "tarih": "30.06.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Güncellenen İşletme Niteliği ve Sınıfını Belirlemek İçin İşletme Beyanı Oluşturma Rehberi Yayınlandı",
-    "link": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9254/guncellenen-isletme-niteligi-ve-sinifini-belirlemek-icin-isletme-beyani-olusturma-rehberi-yayinlandi",
-    "tarih": "22.05.2025",
     "tur": "Duyuru"
    }
   ]
@@ -444,6 +444,12 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
+    "baslik": "TÜBA VE TÜBİTAK BİLİM ÖDÜLLERİ SAHİPLERİNİ BULDU",
+    "link": "https://www.sanayi.gov.tr/medya/haber/tuba-ve-tubitak-bilim-odulleri-sahiplerini-buldu2",
+    "tarih": "29.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "DÜZCE’DE VOLTA MOTOR MAGNEZYUM DÖKÜM TESİSİ AÇILDI",
     "link": "https://www.sanayi.gov.tr/medya/haber/duzcede-volta-motor-magnezyum-dokum-tesisi-acildi",
     "tarih": "25.12.2026",
@@ -466,12 +472,6 @@
     "link": "https://www.sanayi.gov.tr/medya/haber/turkiyesiz-made-in-eu-stratejik-bir-hata",
     "tarih": "22.12.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "BAKAN KACIR, HASAT 2026 PROGRAMINA KATILDI",
-    "link": "https://www.sanayi.gov.tr/medya/haber/bakan-kacir-hasat-2026-programina-katildi",
-    "tarih": "18.12.2026",
-    "tur": "Haber"
    }
   ]
  },
@@ -479,33 +479,33 @@
   "kategori": "Sanayi ve Teknoloji Bakanlığı",
   "items": [
    {
-    "baslik": "İTOB OSB İmar Planı Değişikliği",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#itob-osb-imar-planı-değişikliği",
+    "baslik": "Denizli OSB İmar Planı Değişikliği",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#denizli-osb-imar-planı-değişikliği",
+    "tarih": "30.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Turgutlu 1. OSB İmar Planı Değişikliği",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#turgutlu-1-osb-imar-planı-değişikliği",
+    "tarih": "30.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "İkitelli ESOT OSB İmar Planı Değişikliği",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#ikitelli-esot-osb-imar-planı-değişikliği",
+    "tarih": "30.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Ergene-1 OSB İlave ve Değişiklik İmar Planı",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#ergene-1-osb-ilave-ve-değişiklik-imar-planı",
+    "tarih": "30.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "Uluslararası Güncel Gelişmeler Forumu Aralık Ayı Etkinlikleri Gerçekleştirildi",
+    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#uluslararası-güncel-gelişmeler-forumu-aralık-ayı-etkinlikler",
     "tarih": "29.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "2027 Yılı Yatırım Teşvik Belgesi Fatura İşlemleri",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#2027-yılı-yatırım-teşvik-belgesi-fatura-işlemleri",
-    "tarih": "28.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Diyarbakır OSB İmar Planı Değişikliği",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#diyarbakır-osb-imar-planı-değişikliği",
-    "tarih": "25.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Denizli Deri İhtisas ve Karma OSB 1/5000 Nazım ve 1/1000 Ölçekli İmar Planı Değişikliği Onayı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#denizli-deri-ihtisas-ve-karma-osb-1-5000-nazım-ve-1-1000-ölç",
-    "tarih": "25.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "Yalıboyu OSB 1/5000 Nazım ve 1/1000 Ölçekli İmar Planı",
-    "link": "https://www.sanayi.gov.tr/medya/duyurular/liste#yalıboyu-osb-1-5000-nazım-ve-1-1000-ölçekli-imar-planı",
-    "tarih": "24.12.2026",
     "tur": "Duyuru"
    }
   ]
