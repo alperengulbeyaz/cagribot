@@ -95,6 +95,12 @@
   "kategori": "Kahramanmaraş Teknokent",
   "items": [
    {
+    "baslik": "Fikirden Girişime Uzanan Yol ve Mühendisliğin Hukuki Boyutu Semineri",
+    "link": "https://teknokentmaras.com/tr/haberler/fikirden-girisime-uzanan-yol-ve-muhendisligin-hukuki-boyutu-semineri",
+    "tarih": "30.12.2026",
+    "tur": "Haber"
+   },
+   {
     "baslik": "KSÜ’de 40 Oyun Oyuncusuyla Buluştu: Demo Day 2026 Tamamlandı",
     "link": "https://teknokentmaras.com/tr/haberler/ksude-40-oyun-oyuncusuyla-bulustu-demo-day-2026-tamamlandi",
     "tarih": "11.12.2026",
@@ -105,18 +111,18 @@
     "link": "https://teknokentmaras.com/tr/haberler/kahramanmaras-teknokent-16-milyar-tllik-ar-ge-satis-hacmine-ulasti",
     "tarih": "01.12.2026",
     "tur": "Haber"
-   },
-   {
-    "baslik": "Sosyal Etki Maratonu’27 İçin Hazırlıklar Başladı",
-    "link": "https://teknokentmaras.com/tr/haberler/sosyal-etki-maratonu27-icin-hazirliklar-basladi",
-    "tarih": "01.12.2026",
-    "tur": "Haber"
    }
   ]
  },
  "Gaziantep OSB Teknokent|https://osbteknokent.com.tr/etkinlikler-2/": {
   "kategori": "Gaziantep OSB Teknokent",
   "items": [
+   {
+    "baslik": "@turkiyedeisdunyasi Gaziantep sanayisini akademik bilgi ve teknoloji girişimleriyle buluşturan Hasan Kalyoncu Üniversitesi Organize Sanayi…",
+    "link": "https://www.instagram.com/p/Dhk2m3Cu2jd/",
+    "tarih": "",
+    "tur": "Etkinlik"
+   },
    {
     "baslik": "Avrupa Birliği (AB) ve Alman Federal Ekonomik İşbirliği ve Kalkınma Bakanlığı (BMZ) tarafından ortaklaşa finanse edilen, Alman Uluslararası…",
     "link": "https://www.instagram.com/p/DhYd7VxjjQS/",
@@ -126,12 +132,6 @@
    {
     "baslik": "Gazi Mustafa Kemal Atatürk’ün izinde, Gaziantep’in kurtuluş mücadelesini saygı ve gururla anıyoruz. 25 Aralık, yalnızca bir kurtuluş günü…",
     "link": "https://www.instagram.com/p/DhVqtg1OCxv/",
-    "tarih": "",
-    "tur": "Etkinlik"
-   },
-   {
-    "baslik": "Tebrikler TAON Robotics! 🎉 Teknokentimiz bünyesinde faaliyet gösteren TAON Robotics, “MeteX Otonom Hizmet Robotu” projesiyle KOSGEB…",
-    "link": "https://www.instagram.com/p/DhP8SEUN_SC/",
     "tarih": "",
     "tur": "Etkinlik"
    }
@@ -164,6 +164,24 @@
   "kategori": "TÜBİTAK",
   "items": [
    {
+    "baslik": "TÜBİTAK BiGG Yatırım 2026 Yılı 2. Çağrısı Sonuçları Açıklandı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/tubitak-bigg-yatirim-2026-yili-2-cagrisi-sonuclari-aciklandi",
+    "tarih": "30.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "2537 TÜBİTAK–Çek Bilimler Akademisi (CAS) İkili İşbirliği Programı 2026 Yılı Başvuru Sonuçları Açıklandı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/2537-tubitak-cek-bilimler-akademisi-cas-ikili-isbirligi-programi-2026-yili-basvuru-sonuclari-aciklandi",
+    "tarih": "30.12.2026",
+    "tur": "Duyuru"
+   },
+   {
+    "baslik": "1709-EUREKA-EUROSTARS 2027 Yılı 1. Çağrısı Açıldı",
+    "link": "https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi",
+    "tarih": "30.12.2026",
+    "tur": "Duyuru"
+   },
+   {
     "baslik": "2568 TÜBİTAK-Çin Bilimler Akademisi (CAS) İkili İşbirliği Programı 2026 Yılı Başvuru Sonuçları Açıklandı",
     "link": "https://tubitak.gov.tr/tr/duyuru/2568-tubitak-cin-bilimler-akademisi-cas-ikili-isbirligi-programi-2026-yili-basvuru-sonuclari-aciklandi",
     "tarih": "24.12.2026",
@@ -174,30 +192,18 @@
     "link": "https://tubitak.gov.tr/tr/duyuru/1007-programi-gorunmezlik-yetenegi-golge-projesi-cagrisi-acildi",
     "tarih": "24.12.2026",
     "tur": "Duyuru"
-   },
-   {
-    "baslik": "IRA-SME 39. Çağrısı Başvuruya Açıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi",
-    "tarih": "21.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "EUREKA – CELTIC-NEXT 2027 Bahar Çağrısı Açıldı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi",
-    "tarih": "21.12.2026",
-    "tur": "Duyuru"
-   },
-   {
-    "baslik": "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı",
-    "link": "https://tubitak.gov.tr/tr/duyuru/2523-tubitak-kore-ulusal-arastirma-vakfi-nrf-ikili-isbirligi-programi-basvuru-sonuclari-aciklandi",
-    "tarih": "21.12.2026",
-    "tur": "Duyuru"
    }
   ]
  },
  "TÜBİTAK|https://tubitak.gov.tr/tr/haberler": {
   "kategori": "TÜBİTAK",
   "items": [
+   {
+    "baslik": "Millî Teknoloji Kulüpler Birliği’nin İlk Bölgesel Buluşması Bursa’da Yapıldı",
+    "link": "https://tubitak.gov.tr/tr/haber/milli-teknoloji-kulupler-birliginin-ilk-bolgesel-bulusmasi-bursada-yapildi",
+    "tarih": "31.12.2026",
+    "tur": "Haber"
+   },
    {
     "baslik": "2026 TÜBİTAK Bilim, Özel, Hizmet ve Teşvik Ödülleri Verildi",
     "link": "https://tubitak.gov.tr/tr/haber/2026-tubitak-bilim-ozel-hizmet-ve-tesvik-odulleri-verildi",
@@ -220,12 +226,6 @@
     "baslik": "TÜBİTAK Bursları Artırıldı",
     "link": "https://tubitak.gov.tr/tr/haber/tubitak-burslari-artirildi-2",
     "tarih": "21.12.2026",
-    "tur": "Haber"
-   },
-   {
-    "baslik": "TÜBİTAK ve Halkbank İş Birliğiyle Düzenlenen HackAntarktika’da Kazanan Belli Oldu",
-    "link": "https://tubitak.gov.tr/tr/haber/tubitak-ve-halkbank-birligiyle-duzenlenen-hackantarktikada-kazanan-belli-oldu",
-    "tarih": "14.12.2026",
     "tur": "Haber"
    }
   ]
